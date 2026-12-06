@@ -1,3 +1,10 @@
+// TO DO:
+// Bus Endpoints:
+// POST /buses → Add a new bus.
+// GET /buses/available/:seats
+//  → Retrieve all buses with more than the specified number of available seats.
+
+
 const express = require('express');
 const app = express();
 const port = 3000;
